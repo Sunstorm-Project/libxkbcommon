@@ -1,0 +1,5 @@
+P SSTlsolc  POSIX compatibility library
+P SSTxcb    X11 C Binding library
+P SSTxau    X11 authorization library
+P SSTxdmcp  X Display Manager Control Protocol
+P SSTxcbp   X11 XCB protocol descriptions
